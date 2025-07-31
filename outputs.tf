@@ -1,20 +1,20 @@
-output "environment_ids" {
-  description = "Map of environment keys to their resource IDs"
+output "cae_ids" {
+  description = "Map of container app environment keys to their resource IDs"
   value = {
-    for env, env_res in azurerm_container_app_environment.this :
-    env => env_res.id
+    for cae_key, cae_res in azurerm_container_app_environment.cae :
+    cae_key => cae_res.id
   }
 }
 
-output "environment_names" {
-  description = "Map of environment keys to their names"
+output "cae_names" {
+  description = "Map of container app environment keys to their names"
   value = {
-    for env, env_res in azurerm_container_app_environment.this :
-    env => env_res.name
+    for cae_key, cae_res in azurerm_container_app_environment.cae :
+    cae_key => cae_res.name
   }
 }
 
-output "environments" {
-  description = "Full map of created Container App Environments"
-  value       = azurerm_container_app_environment.this
+output "cae_objects" {
+  description = "Full map of created Container App Environment resources"
+  value       = azurerm_container_app_environment.cae
 }

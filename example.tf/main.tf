@@ -1,7 +1,7 @@
 module "containerapp_envs" {
   source = "./modules/containerapp-environment"
 
-  environments = {
+  cae_configs = {
     dev = {
       location             = "westeurope"
       resource_group_name  = "rg-dev"

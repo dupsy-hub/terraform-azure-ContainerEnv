@@ -1,5 +1,5 @@
-resource "azurerm_container_app_environment" "this" {
-  for_each = var.environments
+resource "azurerm_container_app_environment" "cae" {
+  for_each = var.cae_configs
 
   name                = try(each.value.name, "teleios-cae-${each.key}")
   location            = each.value.location

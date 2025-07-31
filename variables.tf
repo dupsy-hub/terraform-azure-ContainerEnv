@@ -1,4 +1,4 @@
-variable "environments" {
+variable "cae_configs" {
   description = <<EOT
 A map of Container App Environments to create. Each key is the environment name (e.g., dev, staging),
 and each value is an object with optional subnet and log analytics settings.
@@ -24,4 +24,9 @@ EOT
     tags                        = optional(map(string))
   }))
 }
+
+
+
+
+
 
