@@ -1,3 +1,4 @@
+# Output the IDs of each container app environment
 output "containerapp_envs_ids" {
   description = "Map of container app environment keys to their resource IDs"
   value = {
@@ -6,6 +7,7 @@ output "containerapp_envs_ids" {
   }
 }
 
+# Output the names of the container app environments
 output "containerapp_envs_names" {
   description = "Map of container app environment keys to their names"
   value = {
@@ -14,6 +16,7 @@ output "containerapp_envs_names" {
   }
 }
 
+# Output the full map of container app environment resources
 output "containerapp_envs_objects" {
   description = "Full map of created Container App Environment resources"
   value       = azurerm_container_app_environment.containerapp_envs
