@@ -16,12 +16,12 @@ Example:
 }
 EOT
   type = map(object({
-    name                        = optional(string)
-    location                    = string
-    resource_group_name         = string
-    log_analytics_workspace_id  = optional(string)
-    infrastructure_subnet_id    = optional(string)
-    tags                        = optional(map(string))
+    name                       = optional(string)
+    location                   = string
+    resource_group_name        = string
+    log_analytics_workspace_id = optional(string)
+    infrastructure_subnet_id   = optional(string)
+    tags                       = optional(map(string))
   }))
 }
 
