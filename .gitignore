@@ -1,0 +1,15 @@
+# Local Terraform state
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+crash.log
+
+# Local .tfvars files (sensitive values)
+*.auto.tfvars
+*.tfvars
+
+# Editor/OS-specific
+*.log
+*.DS_Store
+*.swp
