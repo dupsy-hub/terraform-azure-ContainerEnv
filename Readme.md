@@ -109,4 +109,4 @@ This keeps the CAE lightweight by omitting diagnostics when not needed.
 #### Notes
 - This module does not create the Log Analytics Workspace or VNet. You must create them separately and pass in their IDs.
 
-- All inputs like location, resource_group_name, and optional subnet/log IDs must be correct and valid.
+- All inputs like location, resource_group_name, and optional subnet/log IDs must be correct and valid..
